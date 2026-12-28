@@ -7,12 +7,8 @@
       "language": "Markdown",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating technologies.",
-      "stars": 571287,
+      "stars": 571590,
       "history": [
-        {
-          "stars": 550196,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 550480,
           "recorded_at": "2026-09-29"
@@ -368,9 +364,13 @@
         {
           "stars": 571287,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 571590,
+          "recorded_at": "2026-12-28"
         }
       ],
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "isNew": false,
       "category": null
     },
@@ -381,14 +381,10 @@
       "description": "😎 Awesome lists about all kinds of interesting topics",
       "language": null,
       "url": "https://github.com/sindresorhus/awesome",
-      "stars": 559116,
+      "stars": 559663,
       "created_at": "2014-07-11T13:42:37Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 511567,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 512072,
           "recorded_at": "2026-09-29"
@@ -744,6 +740,10 @@
         {
           "stars": 559116,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 559663,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -756,9 +756,9 @@
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
       "url": "https://github.com/morluto/rea",
-      "stars": 511876,
+      "stars": 512958,
       "created_at": "2026-04-14T00:51:32Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
         {
           "stars": 170731,
@@ -1059,6 +1059,10 @@
         {
           "stars": 511876,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 512958,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -1072,14 +1076,10 @@
       "description": "A collective list of free APIs",
       "language": "Python",
       "url": "https://github.com/public-apis/public-apis",
-      "stars": 506493,
+      "stars": 506705,
       "created_at": "2016-03-20T23:49:42Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 483867,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 484145,
           "recorded_at": "2026-09-29"
@@ -1435,6 +1435,10 @@
         {
           "stars": 506493,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 506705,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -1447,14 +1451,10 @@
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460613,
+      "stars": 460643,
       "created_at": "2014-12-24T17:49:19Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 456382,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 456480,
           "recorded_at": "2026-09-29"
@@ -1810,6 +1810,10 @@
         {
           "stars": 460613,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 460643,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -1822,14 +1826,10 @@
       "description": ":books: Freely available programming books",
       "language": "Python",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "stars": 404403,
+      "stars": 404473,
       "created_at": "2013-10-11T06:50:37Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 398006,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 398095,
           "recorded_at": "2026-09-29"
@@ -2185,6 +2185,10 @@
         {
           "stars": 404403,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 404473,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -2197,14 +2201,10 @@
       "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
       "url": "https://github.com/openclaw/openclaw",
-      "stars": 396885,
+      "stars": 396940,
       "created_at": "2025-11-24T10:16:47Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 390670,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 390752,
           "recorded_at": "2026-09-29"
@@ -2560,6 +2560,10 @@
         {
           "stars": 396885,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 396940,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -2572,14 +2576,10 @@
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
       "url": "https://github.com/donnemartin/system-design-primer",
-      "stars": 381572,
+      "stars": 381773,
       "created_at": "2017-02-26T16:15:28Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 372208,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 372398,
           "recorded_at": "2026-09-29"
@@ -2935,6 +2935,10 @@
         {
           "stars": 381572,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 381773,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -2947,14 +2951,10 @@
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 374630,
+      "stars": 374685,
       "created_at": "2017-03-15T13:45:52Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 368342,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 368455,
           "recorded_at": "2026-09-29"
@@ -3310,6 +3310,10 @@
         {
           "stars": 374630,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 374685,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -3322,14 +3326,10 @@
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
       "url": "https://github.com/jwasham/coding-interview-university",
-      "stars": 366179,
+      "stars": 366199,
       "created_at": "2016-06-06T02:34:12Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 362022,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 362092,
           "recorded_at": "2026-09-29"
@@ -3685,6 +3685,10 @@
         {
           "stars": 366179,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 366199,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -3697,14 +3701,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 358143,
+      "stars": 358741,
       "created_at": "2026-02-03T11:15:53Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 270793,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 271437,
           "recorded_at": "2026-09-29"
@@ -4060,6 +4060,10 @@
         {
           "stars": 358143,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 358741,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -4072,14 +4076,10 @@
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "language": null,
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "stars": 350240,
+      "stars": 350625,
       "created_at": "2015-06-01T02:33:17Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 322295,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 322538,
           "recorded_at": "2026-09-29"
@@ -4435,6 +4435,10 @@
         {
           "stars": 350240,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 350625,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -4447,14 +4451,10 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "url": "https://github.com/obra/superpowers",
-      "stars": 344183,
+      "stars": 344633,
       "created_at": "2025-10-09T19:45:18Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 292225,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 292570,
           "recorded_at": "2026-09-29"
@@ -4810,6 +4810,10 @@
         {
           "stars": 344183,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 344633,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -4822,14 +4826,10 @@
       "description": "An opinionated list of Python frameworks, libraries, tools, and resources",
       "language": "Python",
       "url": "https://github.com/vinta/awesome-python",
-      "stars": 342703,
+      "stars": 342950,
       "created_at": "2014-06-27T21:00:06Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 323602,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 323895,
           "recorded_at": "2026-09-29"
@@ -5185,6 +5185,10 @@
         {
           "stars": 342703,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 342950,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -5197,14 +5201,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 329849,
+      "stars": 330542,
       "created_at": "2026-01-18T00:51:51Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 268489,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 269115,
           "recorded_at": "2026-09-29"
@@ -5560,6 +5560,10 @@
         {
           "stars": 329849,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 330542,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -5572,14 +5576,10 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 300821,
+      "stars": 301318,
       "created_at": "2026-08-13T11:56:32Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 237934,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 238984,
           "recorded_at": "2026-09-29"
@@ -5935,6 +5935,10 @@
         {
           "stars": 300821,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 301318,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -5948,14 +5952,10 @@
       "description": "Curated list of project-based tutorials",
       "language": "Python",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "stars": 292393,
+      "stars": 292484,
       "created_at": "2017-04-12T05:07:46Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 284978,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 285159,
           "recorded_at": "2026-09-29"
@@ -6311,6 +6311,10 @@
         {
           "stars": 292393,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 292484,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -6323,14 +6327,10 @@
       "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
       "language": null,
       "url": "https://github.com/996icu/996.ICU",
-      "stars": 277185,
+      "stars": 277182,
       "created_at": "2019-03-26T07:31:14Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 277248,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 277245,
           "recorded_at": "2026-09-29"
@@ -6686,6 +6686,10 @@
         {
           "stars": 277185,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 277182,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -6698,14 +6702,10 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 276489,
+      "stars": 276743,
       "created_at": "2025-07-22T22:22:28Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 249543,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 249850,
           "recorded_at": "2026-09-29"
@@ -7061,6 +7061,10 @@
         {
           "stars": 276489,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 276743,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -7073,14 +7077,10 @@
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "language": null,
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-      "stars": 269187,
+      "stars": 269479,
       "created_at": "2018-06-23T10:43:14Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 246415,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 246665,
           "recorded_at": "2026-09-29"
@@ -7436,6 +7436,10 @@
         {
           "stars": 269187,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 269479,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -7448,14 +7452,10 @@
       "description": "Linux kernel source tree",
       "language": "C",
       "url": "https://github.com/torvalds/linux",
-      "stars": 258038,
+      "stars": 258137,
       "created_at": "2011-09-04T22:48:12Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 250392,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 250511,
           "recorded_at": "2026-09-29"
@@ -7811,6 +7811,10 @@
         {
           "stars": 258038,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 258137,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -7823,14 +7827,10 @@
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
       "url": "https://github.com/react/react",
-      "stars": 251660,
+      "stars": 251675,
       "created_at": "2013-05-24T16:15:54Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 250788,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 250819,
           "recorded_at": "2026-09-29"
@@ -8186,6 +8186,10 @@
         {
           "stars": 251660,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 251675,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -8198,14 +8202,10 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "stars": 243340,
+      "stars": 243492,
       "created_at": "2026-01-27T03:53:13Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 215566,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 215734,
           "recorded_at": "2026-09-29"
@@ -8561,6 +8561,10 @@
         {
           "stars": 243340,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 243492,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -8573,12 +8577,8 @@
       "language": "Rust",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source AI coding agent. Free models included.",
-      "stars": 236654,
+      "stars": 236976,
       "history": [
-        {
-          "stars": 210459,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 210673,
           "recorded_at": "2026-09-29"
@@ -8934,9 +8934,13 @@
         {
           "stars": 236654,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 236976,
+          "recorded_at": "2026-12-28"
         }
       ],
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "isNew": false,
       "category": null
     },
@@ -8947,14 +8951,10 @@
       "description": "All Algorithms implemented in Python",
       "language": "Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 227025,
+      "stars": 227046,
       "created_at": "2016-07-16T09:44:01Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 225078,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 225104,
           "recorded_at": "2026-09-29"
@@ -9310,6 +9310,10 @@
         {
           "stars": 227025,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 227046,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -9322,14 +9326,10 @@
       "description": "The context API to search, scrape, and interact with the web at scale. 🔥",
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 224356,
+      "stars": 224677,
       "created_at": "2024-04-15T21:02:29Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 185611,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 186113,
           "recorded_at": "2026-09-29"
@@ -9685,6 +9685,10 @@
         {
           "stars": 224356,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 224677,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -9697,9 +9701,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220148,
+      "stars": 220668,
       "created_at": "2026-06-12T00:52:37Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
         {
           "stars": 174872,
@@ -9956,6 +9960,10 @@
         {
           "stars": 220148,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 220668,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -9969,14 +9977,10 @@
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "stars": 218670,
+      "stars": 218949,
       "created_at": "2020-10-26T04:22:55Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 194000,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 194188,
           "recorded_at": "2026-09-29"
@@ -10332,10 +10336,98 @@
         {
           "stars": 218670,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 218949,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
       "category": "devtools"
+    },
+    {
+      "full_name": "stablyai/orca",
+      "name": "orca",
+      "owner": "stablyai",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 217835,
+      "created_at": "2026-03-17T03:28:57Z",
+      "fetched_at": "2026-12-28",
+      "history": [
+        {
+          "stars": 177032,
+          "recorded_at": "2026-12-12"
+        },
+        {
+          "stars": 178718,
+          "recorded_at": "2026-12-13"
+        },
+        {
+          "stars": 181892,
+          "recorded_at": "2026-12-14"
+        },
+        {
+          "stars": 185611,
+          "recorded_at": "2026-12-15"
+        },
+        {
+          "stars": 187686,
+          "recorded_at": "2026-12-16"
+        },
+        {
+          "stars": 189564,
+          "recorded_at": "2026-12-17"
+        },
+        {
+          "stars": 192457,
+          "recorded_at": "2026-12-18"
+        },
+        {
+          "stars": 194792,
+          "recorded_at": "2026-12-19"
+        },
+        {
+          "stars": 197007,
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "stars": 199661,
+          "recorded_at": "2026-12-21"
+        },
+        {
+          "stars": 202886,
+          "recorded_at": "2026-12-22"
+        },
+        {
+          "stars": 205630,
+          "recorded_at": "2026-12-23"
+        },
+        {
+          "stars": 208575,
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "stars": 211452,
+          "recorded_at": "2026-12-25"
+        },
+        {
+          "stars": 213734,
+          "recorded_at": "2026-12-26"
+        },
+        {
+          "stars": 215526,
+          "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 217835,
+          "recorded_at": "2026-12-28"
+        }
+      ],
+      "isNew": false,
+      "firstSeen": "2026-12-12",
+      "category": "ai"
     },
     {
       "full_name": "n8n-io/n8n",
@@ -10344,12 +10436,8 @@
       "language": "TypeScript",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation with native AI.",
-      "stars": 215687,
+      "stars": 215779,
       "history": [
-        {
-          "stars": 206147,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 206233,
           "recorded_at": "2026-09-29"
@@ -10705,90 +10793,14 @@
         {
           "stars": 215687,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 215779,
+          "recorded_at": "2026-12-28"
         }
       ],
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "isNew": false,
-      "category": "ai"
-    },
-    {
-      "full_name": "stablyai/orca",
-      "name": "orca",
-      "owner": "stablyai",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "url": "https://github.com/stablyai/orca",
-      "stars": 215526,
-      "created_at": "2026-03-17T03:28:57Z",
-      "fetched_at": "2026-12-27",
-      "history": [
-        {
-          "stars": 177032,
-          "recorded_at": "2026-12-12"
-        },
-        {
-          "stars": 178718,
-          "recorded_at": "2026-12-13"
-        },
-        {
-          "stars": 181892,
-          "recorded_at": "2026-12-14"
-        },
-        {
-          "stars": 185611,
-          "recorded_at": "2026-12-15"
-        },
-        {
-          "stars": 187686,
-          "recorded_at": "2026-12-16"
-        },
-        {
-          "stars": 189564,
-          "recorded_at": "2026-12-17"
-        },
-        {
-          "stars": 192457,
-          "recorded_at": "2026-12-18"
-        },
-        {
-          "stars": 194792,
-          "recorded_at": "2026-12-19"
-        },
-        {
-          "stars": 197007,
-          "recorded_at": "2026-12-20"
-        },
-        {
-          "stars": 199661,
-          "recorded_at": "2026-12-21"
-        },
-        {
-          "stars": 202886,
-          "recorded_at": "2026-12-22"
-        },
-        {
-          "stars": 205630,
-          "recorded_at": "2026-12-23"
-        },
-        {
-          "stars": 208575,
-          "recorded_at": "2026-12-24"
-        },
-        {
-          "stars": 211452,
-          "recorded_at": "2026-12-25"
-        },
-        {
-          "stars": 213734,
-          "recorded_at": "2026-12-26"
-        },
-        {
-          "stars": 215526,
-          "recorded_at": "2026-12-27"
-        }
-      ],
-      "isNew": false,
-      "firstSeen": "2026-12-12",
       "category": "ai"
     },
     {
@@ -10798,14 +10810,10 @@
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "language": "HTML",
       "url": "https://github.com/ossu/computer-science",
-      "stars": 214050,
+      "stars": 214069,
       "created_at": "2014-05-04T00:18:39Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 209519,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 209577,
           "recorded_at": "2026-09-29"
@@ -11161,6 +11169,10 @@
         {
           "stars": 214050,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 214069,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -11173,14 +11185,10 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "url": "https://github.com/anthropics/skills",
-      "stars": 212580,
+      "stars": 212878,
       "created_at": "2025-09-22T15:53:31Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 178690,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 178856,
           "recorded_at": "2026-09-29"
@@ -11536,6 +11544,10 @@
         {
           "stars": 212580,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 212878,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -11548,14 +11560,10 @@
       "description": "DigitalPlat FreeDomain: Free Domain For Everyone",
       "language": "Markdown",
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
-      "stars": 212544,
+      "stars": 212629,
       "created_at": "2024-05-30T13:23:00Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 201416,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 201559,
           "recorded_at": "2026-09-29"
@@ -11911,6 +11919,10 @@
         {
           "stars": 212544,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 212629,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -11925,12 +11937,8 @@
       "url": "https://github.com/vuejs/vue",
       "stars": 210482,
       "created_at": "2013-07-29T03:24:51Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 212840,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 212839,
           "recorded_at": "2026-09-29"
@@ -12286,385 +12294,14 @@
         {
           "stars": 210482,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 210482,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
       "category": "framework"
-    },
-    {
-      "full_name": "massgravel/Microsoft-Activation-Scripts",
-      "name": "Microsoft-Activation-Scripts",
-      "owner": "massgravel",
-      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
-      "language": "Batchfile",
-      "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
-      "stars": 204665,
-      "created_at": "2020-01-12T23:03:34Z",
-      "fetched_at": "2026-12-27",
-      "history": [
-        {
-          "stars": 192174,
-          "recorded_at": "2026-09-28"
-        },
-        {
-          "stars": 192310,
-          "recorded_at": "2026-09-29"
-        },
-        {
-          "stars": 192411,
-          "recorded_at": "2026-09-30"
-        },
-        {
-          "stars": 192534,
-          "recorded_at": "2026-10-01"
-        },
-        {
-          "stars": 192763,
-          "recorded_at": "2026-10-02"
-        },
-        {
-          "stars": 193053,
-          "recorded_at": "2026-10-03"
-        },
-        {
-          "stars": 193193,
-          "recorded_at": "2026-10-04"
-        },
-        {
-          "stars": 193378,
-          "recorded_at": "2026-10-05"
-        },
-        {
-          "stars": 193477,
-          "recorded_at": "2026-10-06"
-        },
-        {
-          "stars": 193585,
-          "recorded_at": "2026-10-07"
-        },
-        {
-          "stars": 193719,
-          "recorded_at": "2026-10-08"
-        },
-        {
-          "stars": 193642,
-          "recorded_at": "2026-10-09"
-        },
-        {
-          "stars": 193733,
-          "recorded_at": "2026-10-10"
-        },
-        {
-          "stars": 193868,
-          "recorded_at": "2026-10-11"
-        },
-        {
-          "stars": 194015,
-          "recorded_at": "2026-10-12"
-        },
-        {
-          "stars": 194188,
-          "recorded_at": "2026-10-13"
-        },
-        {
-          "stars": 194332,
-          "recorded_at": "2026-10-14"
-        },
-        {
-          "stars": 194503,
-          "recorded_at": "2026-10-15"
-        },
-        {
-          "stars": 194630,
-          "recorded_at": "2026-10-16"
-        },
-        {
-          "stars": 194751,
-          "recorded_at": "2026-10-17"
-        },
-        {
-          "stars": 194863,
-          "recorded_at": "2026-10-18"
-        },
-        {
-          "stars": 194982,
-          "recorded_at": "2026-10-19"
-        },
-        {
-          "stars": 195118,
-          "recorded_at": "2026-10-20"
-        },
-        {
-          "stars": 195257,
-          "recorded_at": "2026-10-21"
-        },
-        {
-          "stars": 195505,
-          "recorded_at": "2026-10-22"
-        },
-        {
-          "stars": 195618,
-          "recorded_at": "2026-10-23"
-        },
-        {
-          "stars": 195739,
-          "recorded_at": "2026-10-24"
-        },
-        {
-          "stars": 196004,
-          "recorded_at": "2026-10-25"
-        },
-        {
-          "stars": 196147,
-          "recorded_at": "2026-10-26"
-        },
-        {
-          "stars": 196307,
-          "recorded_at": "2026-10-27"
-        },
-        {
-          "stars": 196491,
-          "recorded_at": "2026-10-28"
-        },
-        {
-          "stars": 196727,
-          "recorded_at": "2026-10-29"
-        },
-        {
-          "stars": 196891,
-          "recorded_at": "2026-10-30"
-        },
-        {
-          "stars": 197019,
-          "recorded_at": "2026-10-31"
-        },
-        {
-          "stars": 197133,
-          "recorded_at": "2026-11-01"
-        },
-        {
-          "stars": 197268,
-          "recorded_at": "2026-11-02"
-        },
-        {
-          "stars": 197455,
-          "recorded_at": "2026-11-03"
-        },
-        {
-          "stars": 197580,
-          "recorded_at": "2026-11-04"
-        },
-        {
-          "stars": 197715,
-          "recorded_at": "2026-11-05"
-        },
-        {
-          "stars": 197815,
-          "recorded_at": "2026-11-06"
-        },
-        {
-          "stars": 197930,
-          "recorded_at": "2026-11-07"
-        },
-        {
-          "stars": 198040,
-          "recorded_at": "2026-11-08"
-        },
-        {
-          "stars": 198168,
-          "recorded_at": "2026-11-09"
-        },
-        {
-          "stars": 198330,
-          "recorded_at": "2026-11-10"
-        },
-        {
-          "stars": 198471,
-          "recorded_at": "2026-11-11"
-        },
-        {
-          "stars": 198631,
-          "recorded_at": "2026-11-12"
-        },
-        {
-          "stars": 198770,
-          "recorded_at": "2026-11-13"
-        },
-        {
-          "stars": 198914,
-          "recorded_at": "2026-11-14"
-        },
-        {
-          "stars": 199380,
-          "recorded_at": "2026-11-15"
-        },
-        {
-          "stars": 199573,
-          "recorded_at": "2026-11-16"
-        },
-        {
-          "stars": 199778,
-          "recorded_at": "2026-11-17"
-        },
-        {
-          "stars": 199952,
-          "recorded_at": "2026-11-18"
-        },
-        {
-          "stars": 200068,
-          "recorded_at": "2026-11-19"
-        },
-        {
-          "stars": 200223,
-          "recorded_at": "2026-11-20"
-        },
-        {
-          "stars": 200338,
-          "recorded_at": "2026-11-21"
-        },
-        {
-          "stars": 200441,
-          "recorded_at": "2026-11-22"
-        },
-        {
-          "stars": 200594,
-          "recorded_at": "2026-11-23"
-        },
-        {
-          "stars": 200734,
-          "recorded_at": "2026-11-24"
-        },
-        {
-          "stars": 200868,
-          "recorded_at": "2026-11-25"
-        },
-        {
-          "stars": 201007,
-          "recorded_at": "2026-11-26"
-        },
-        {
-          "stars": 201104,
-          "recorded_at": "2026-11-27"
-        },
-        {
-          "stars": 201187,
-          "recorded_at": "2026-11-28"
-        },
-        {
-          "stars": 201319,
-          "recorded_at": "2026-11-29"
-        },
-        {
-          "stars": 201488,
-          "recorded_at": "2026-11-30"
-        },
-        {
-          "stars": 201679,
-          "recorded_at": "2026-12-01"
-        },
-        {
-          "stars": 201832,
-          "recorded_at": "2026-12-02"
-        },
-        {
-          "stars": 201970,
-          "recorded_at": "2026-12-04"
-        },
-        {
-          "stars": 202111,
-          "recorded_at": "2026-12-05"
-        },
-        {
-          "stars": 202208,
-          "recorded_at": "2026-12-06"
-        },
-        {
-          "stars": 202341,
-          "recorded_at": "2026-12-07"
-        },
-        {
-          "stars": 202480,
-          "recorded_at": "2026-12-08"
-        },
-        {
-          "stars": 202600,
-          "recorded_at": "2026-12-09"
-        },
-        {
-          "stars": 202771,
-          "recorded_at": "2026-12-10"
-        },
-        {
-          "stars": 202891,
-          "recorded_at": "2026-12-11"
-        },
-        {
-          "stars": 202979,
-          "recorded_at": "2026-12-12"
-        },
-        {
-          "stars": 203083,
-          "recorded_at": "2026-12-13"
-        },
-        {
-          "stars": 203210,
-          "recorded_at": "2026-12-14"
-        },
-        {
-          "stars": 203390,
-          "recorded_at": "2026-12-15"
-        },
-        {
-          "stars": 203493,
-          "recorded_at": "2026-12-16"
-        },
-        {
-          "stars": 203578,
-          "recorded_at": "2026-12-17"
-        },
-        {
-          "stars": 203705,
-          "recorded_at": "2026-12-18"
-        },
-        {
-          "stars": 203824,
-          "recorded_at": "2026-12-19"
-        },
-        {
-          "stars": 203951,
-          "recorded_at": "2026-12-20"
-        },
-        {
-          "stars": 204061,
-          "recorded_at": "2026-12-21"
-        },
-        {
-          "stars": 204154,
-          "recorded_at": "2026-12-22"
-        },
-        {
-          "stars": 204268,
-          "recorded_at": "2026-12-23"
-        },
-        {
-          "stars": 204364,
-          "recorded_at": "2026-12-24"
-        },
-        {
-          "stars": 204464,
-          "recorded_at": "2026-12-25"
-        },
-        {
-          "stars": 204582,
-          "recorded_at": "2026-12-26"
-        },
-        {
-          "stars": 204665,
-          "recorded_at": "2026-12-27"
-        }
-      ],
-      "isNew": false,
-      "category": null
     },
     {
       "full_name": "microsoft/markitdown",
@@ -12673,14 +12310,10 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "url": "https://github.com/microsoft/markitdown",
-      "stars": 204662,
+      "stars": 204923,
       "created_at": "2024-11-13T19:56:40Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 187349,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 187503,
           "recorded_at": "2026-09-29"
@@ -13036,6 +12669,385 @@
         {
           "stars": 204662,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 204923,
+          "recorded_at": "2026-12-28"
+        }
+      ],
+      "isNew": false,
+      "category": null
+    },
+    {
+      "full_name": "massgravel/Microsoft-Activation-Scripts",
+      "name": "Microsoft-Activation-Scripts",
+      "owner": "massgravel",
+      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
+      "language": "Batchfile",
+      "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
+      "stars": 204782,
+      "created_at": "2020-01-12T23:03:34Z",
+      "fetched_at": "2026-12-28",
+      "history": [
+        {
+          "stars": 192310,
+          "recorded_at": "2026-09-29"
+        },
+        {
+          "stars": 192411,
+          "recorded_at": "2026-09-30"
+        },
+        {
+          "stars": 192534,
+          "recorded_at": "2026-10-01"
+        },
+        {
+          "stars": 192763,
+          "recorded_at": "2026-10-02"
+        },
+        {
+          "stars": 193053,
+          "recorded_at": "2026-10-03"
+        },
+        {
+          "stars": 193193,
+          "recorded_at": "2026-10-04"
+        },
+        {
+          "stars": 193378,
+          "recorded_at": "2026-10-05"
+        },
+        {
+          "stars": 193477,
+          "recorded_at": "2026-10-06"
+        },
+        {
+          "stars": 193585,
+          "recorded_at": "2026-10-07"
+        },
+        {
+          "stars": 193719,
+          "recorded_at": "2026-10-08"
+        },
+        {
+          "stars": 193642,
+          "recorded_at": "2026-10-09"
+        },
+        {
+          "stars": 193733,
+          "recorded_at": "2026-10-10"
+        },
+        {
+          "stars": 193868,
+          "recorded_at": "2026-10-11"
+        },
+        {
+          "stars": 194015,
+          "recorded_at": "2026-10-12"
+        },
+        {
+          "stars": 194188,
+          "recorded_at": "2026-10-13"
+        },
+        {
+          "stars": 194332,
+          "recorded_at": "2026-10-14"
+        },
+        {
+          "stars": 194503,
+          "recorded_at": "2026-10-15"
+        },
+        {
+          "stars": 194630,
+          "recorded_at": "2026-10-16"
+        },
+        {
+          "stars": 194751,
+          "recorded_at": "2026-10-17"
+        },
+        {
+          "stars": 194863,
+          "recorded_at": "2026-10-18"
+        },
+        {
+          "stars": 194982,
+          "recorded_at": "2026-10-19"
+        },
+        {
+          "stars": 195118,
+          "recorded_at": "2026-10-20"
+        },
+        {
+          "stars": 195257,
+          "recorded_at": "2026-10-21"
+        },
+        {
+          "stars": 195505,
+          "recorded_at": "2026-10-22"
+        },
+        {
+          "stars": 195618,
+          "recorded_at": "2026-10-23"
+        },
+        {
+          "stars": 195739,
+          "recorded_at": "2026-10-24"
+        },
+        {
+          "stars": 196004,
+          "recorded_at": "2026-10-25"
+        },
+        {
+          "stars": 196147,
+          "recorded_at": "2026-10-26"
+        },
+        {
+          "stars": 196307,
+          "recorded_at": "2026-10-27"
+        },
+        {
+          "stars": 196491,
+          "recorded_at": "2026-10-28"
+        },
+        {
+          "stars": 196727,
+          "recorded_at": "2026-10-29"
+        },
+        {
+          "stars": 196891,
+          "recorded_at": "2026-10-30"
+        },
+        {
+          "stars": 197019,
+          "recorded_at": "2026-10-31"
+        },
+        {
+          "stars": 197133,
+          "recorded_at": "2026-11-01"
+        },
+        {
+          "stars": 197268,
+          "recorded_at": "2026-11-02"
+        },
+        {
+          "stars": 197455,
+          "recorded_at": "2026-11-03"
+        },
+        {
+          "stars": 197580,
+          "recorded_at": "2026-11-04"
+        },
+        {
+          "stars": 197715,
+          "recorded_at": "2026-11-05"
+        },
+        {
+          "stars": 197815,
+          "recorded_at": "2026-11-06"
+        },
+        {
+          "stars": 197930,
+          "recorded_at": "2026-11-07"
+        },
+        {
+          "stars": 198040,
+          "recorded_at": "2026-11-08"
+        },
+        {
+          "stars": 198168,
+          "recorded_at": "2026-11-09"
+        },
+        {
+          "stars": 198330,
+          "recorded_at": "2026-11-10"
+        },
+        {
+          "stars": 198471,
+          "recorded_at": "2026-11-11"
+        },
+        {
+          "stars": 198631,
+          "recorded_at": "2026-11-12"
+        },
+        {
+          "stars": 198770,
+          "recorded_at": "2026-11-13"
+        },
+        {
+          "stars": 198914,
+          "recorded_at": "2026-11-14"
+        },
+        {
+          "stars": 199380,
+          "recorded_at": "2026-11-15"
+        },
+        {
+          "stars": 199573,
+          "recorded_at": "2026-11-16"
+        },
+        {
+          "stars": 199778,
+          "recorded_at": "2026-11-17"
+        },
+        {
+          "stars": 199952,
+          "recorded_at": "2026-11-18"
+        },
+        {
+          "stars": 200068,
+          "recorded_at": "2026-11-19"
+        },
+        {
+          "stars": 200223,
+          "recorded_at": "2026-11-20"
+        },
+        {
+          "stars": 200338,
+          "recorded_at": "2026-11-21"
+        },
+        {
+          "stars": 200441,
+          "recorded_at": "2026-11-22"
+        },
+        {
+          "stars": 200594,
+          "recorded_at": "2026-11-23"
+        },
+        {
+          "stars": 200734,
+          "recorded_at": "2026-11-24"
+        },
+        {
+          "stars": 200868,
+          "recorded_at": "2026-11-25"
+        },
+        {
+          "stars": 201007,
+          "recorded_at": "2026-11-26"
+        },
+        {
+          "stars": 201104,
+          "recorded_at": "2026-11-27"
+        },
+        {
+          "stars": 201187,
+          "recorded_at": "2026-11-28"
+        },
+        {
+          "stars": 201319,
+          "recorded_at": "2026-11-29"
+        },
+        {
+          "stars": 201488,
+          "recorded_at": "2026-11-30"
+        },
+        {
+          "stars": 201679,
+          "recorded_at": "2026-12-01"
+        },
+        {
+          "stars": 201832,
+          "recorded_at": "2026-12-02"
+        },
+        {
+          "stars": 201970,
+          "recorded_at": "2026-12-04"
+        },
+        {
+          "stars": 202111,
+          "recorded_at": "2026-12-05"
+        },
+        {
+          "stars": 202208,
+          "recorded_at": "2026-12-06"
+        },
+        {
+          "stars": 202341,
+          "recorded_at": "2026-12-07"
+        },
+        {
+          "stars": 202480,
+          "recorded_at": "2026-12-08"
+        },
+        {
+          "stars": 202600,
+          "recorded_at": "2026-12-09"
+        },
+        {
+          "stars": 202771,
+          "recorded_at": "2026-12-10"
+        },
+        {
+          "stars": 202891,
+          "recorded_at": "2026-12-11"
+        },
+        {
+          "stars": 202979,
+          "recorded_at": "2026-12-12"
+        },
+        {
+          "stars": 203083,
+          "recorded_at": "2026-12-13"
+        },
+        {
+          "stars": 203210,
+          "recorded_at": "2026-12-14"
+        },
+        {
+          "stars": 203390,
+          "recorded_at": "2026-12-15"
+        },
+        {
+          "stars": 203493,
+          "recorded_at": "2026-12-16"
+        },
+        {
+          "stars": 203578,
+          "recorded_at": "2026-12-17"
+        },
+        {
+          "stars": 203705,
+          "recorded_at": "2026-12-18"
+        },
+        {
+          "stars": 203824,
+          "recorded_at": "2026-12-19"
+        },
+        {
+          "stars": 203951,
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "stars": 204061,
+          "recorded_at": "2026-12-21"
+        },
+        {
+          "stars": 204154,
+          "recorded_at": "2026-12-22"
+        },
+        {
+          "stars": 204268,
+          "recorded_at": "2026-12-23"
+        },
+        {
+          "stars": 204364,
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "stars": 204464,
+          "recorded_at": "2026-12-25"
+        },
+        {
+          "stars": 204582,
+          "recorded_at": "2026-12-26"
+        },
+        {
+          "stars": 204665,
+          "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 204782,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -13048,14 +13060,10 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "url": "https://github.com/avelino/awesome-go",
-      "stars": 202093,
+      "stars": 202315,
       "created_at": "2014-07-06T13:42:15Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 185913,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 186056,
           "recorded_at": "2026-09-29"
@@ -13411,6 +13419,10 @@
         {
           "stars": 202093,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 202315,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -13423,14 +13435,10 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200356,
+      "stars": 200382,
       "created_at": "2015-11-07T01:19:20Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 200572,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 200597,
           "recorded_at": "2026-09-29"
@@ -13786,6 +13794,10 @@
         {
           "stars": 200356,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 200382,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -13798,14 +13810,10 @@
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
       "language": "Python",
       "url": "https://github.com/521xueweihan/HelloGitHub",
-      "stars": 198576,
+      "stars": 198875,
       "created_at": "2016-05-04T06:24:11Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 178896,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 179073,
           "recorded_at": "2026-09-29"
@@ -14161,6 +14169,10 @@
         {
           "stars": 198576,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 198875,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -14173,14 +14185,10 @@
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
       "language": "JavaScript",
       "url": "https://github.com/trekhleb/javascript-algorithms",
-      "stars": 196800,
+      "stars": 196806,
       "created_at": "2018-03-24T07:47:04Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 196826,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 196835,
           "recorded_at": "2026-09-29"
@@ -14536,6 +14544,10 @@
         {
           "stars": 196800,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 196806,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -14548,14 +14560,10 @@
       "description": "Visual Studio Code",
       "language": "TypeScript",
       "url": "https://github.com/microsoft/vscode",
-      "stars": 194753,
+      "stars": 194784,
       "created_at": "2015-09-03T20:23:38Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 193189,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 193243,
           "recorded_at": "2026-09-29"
@@ -14911,6 +14919,10 @@
         {
           "stars": 194753,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 194784,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -14923,14 +14935,10 @@
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194051,
+      "stars": 194019,
       "created_at": "2026-03-31T08:58:08Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 195291,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 195283,
           "recorded_at": "2026-09-29"
@@ -15286,6 +15294,10 @@
         {
           "stars": 194051,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 194019,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -15298,14 +15310,10 @@
       "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
       "language": "Shell",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "stars": 191697,
+      "stars": 191745,
       "created_at": "2009-08-28T18:15:37Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 189963,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 189983,
           "recorded_at": "2026-09-29"
@@ -15661,6 +15669,10 @@
         {
           "stars": 191697,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 191745,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -15673,14 +15685,10 @@
       "description": "Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "url": "https://github.com/ollama/ollama",
-      "stars": 191539,
+      "stars": 191653,
       "created_at": "2023-06-26T19:39:32Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 181830,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 181884,
           "recorded_at": "2026-09-29"
@@ -16036,6 +16044,10 @@
         {
           "stars": 191539,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 191653,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -16048,14 +16060,10 @@
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188747,
+      "stars": 188785,
       "created_at": "2023-03-16T09:21:07Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 187596,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 187598,
           "recorded_at": "2026-09-29"
@@ -16411,6 +16419,10 @@
         {
           "stars": 188747,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 188785,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -16423,14 +16435,10 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "url": "https://github.com/jackfrued/Python-100-Days",
-      "stars": 188230,
+      "stars": 188236,
       "created_at": "2018-03-01T16:05:52Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 186938,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 186969,
           "recorded_at": "2026-09-29"
@@ -16786,6 +16794,10 @@
         {
           "stars": 188230,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 188236,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -16798,14 +16810,10 @@
       "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
       "language": "JavaScript",
       "url": "https://github.com/CyC2018/CS-Notes",
-      "stars": 186750,
+      "stars": 186749,
       "created_at": "2018-02-13T14:56:24Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 186327,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 186342,
           "recorded_at": "2026-09-29"
@@ -17161,6 +17169,10 @@
         {
           "stars": 186750,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 186749,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -17175,12 +17187,8 @@
       "url": "https://github.com/getify/You-Dont-Know-JS",
       "stars": 184840,
       "created_at": "2013-11-16T02:37:24Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 184978,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 184983,
           "recorded_at": "2026-09-29"
@@ -17536,6 +17544,10 @@
         {
           "stars": 184840,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 184840,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -17548,14 +17560,10 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "url": "https://github.com/flutter/flutter",
-      "stars": 181860,
+      "stars": 181891,
       "created_at": "2015-03-06T22:54:58Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 179131,
-          "recorded_at": "2026-09-28"
-        },
         {
           "stars": 179139,
           "recorded_at": "2026-09-29"
@@ -17911,6 +17919,10 @@
         {
           "stars": 181860,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 181891,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
@@ -17923,14 +17935,10 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181623,
+      "stars": 181682,
       "created_at": "2022-12-05T13:54:13Z",
-      "fetched_at": "2026-12-27",
+      "fetched_at": "2026-12-28",
       "history": [
-        {
-          "stars": 170931,
-          "recorded_at": "2026-09-22"
-        },
         {
           "stars": 171051,
           "recorded_at": "2026-09-23"
@@ -18286,6 +18294,10 @@
         {
           "stars": 181623,
           "recorded_at": "2026-12-27"
+        },
+        {
+          "stars": 181682,
+          "recorded_at": "2026-12-28"
         }
       ],
       "isNew": false,
